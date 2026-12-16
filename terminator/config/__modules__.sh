@@ -14,6 +14,7 @@ terminator::source \
   "${HOME}/.terminator/src/dotnet.sh" \
   "${HOME}/.terminator/src/file.sh" \
   "${HOME}/.terminator/src/gcloud.sh" \
+  "${HOME}/.terminator/src/geekbot.sh" \
   "${HOME}/.terminator/src/ghostty.sh" \
   "${HOME}/.terminator/src/go.sh" \
   "${HOME}/.terminator/src/grc.sh" \
@@ -65,6 +66,7 @@ __modules__=(
   terminator::dotnet
   terminator::file
   terminator::gcloud
+  terminator::geekbot
   terminator::ghostty
   terminator::go
   terminator::grep
